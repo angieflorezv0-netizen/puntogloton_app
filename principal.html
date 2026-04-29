@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Cuenta - Punto Glotón</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header-mimos">
+
+    <div class="header-top">
+
+        <div class="logo-container">
+            <img src="img/punto-gloton-high-resolution-logo.png" class="logo">
+        </div>
+
+        <div class="header-right">
+
+            <div class="info-superior">
+                <span>📍 Área De Cobertura</span>
+                <span>Configura Tu Método De Entrega</span>
+            </div>
+
+            <div class="buscador-acciones">
+
+                <div class="buscador">
+                    <input type="text" placeholder="Buscar por productos...">
+                    <button>🔍</button>
+                </div>
+
+                <a href="login.html"mostrarCuenta() class="btn-sesion">
+                    INICIAR SESIÓN
+                </a>
+
+                <a href="carrito.html" class="btn-carrito">🛒 MI CARRITO</a>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="barra-roja">
+     <a href="cremhelado.html">COMPRA TU CREM HELADO ▼</a>
+        <a href="#">PACKS</a>
+        <a href="#">JUMBO</a>
+    </div>
+
+</header>
+
+<div id="contenidoPrincipal">
+
+   <!-- slider -->
+   <!-- productos -->
+   <!-- recomendados -->
+   <!-- acompañantes -->
+   <!-- footer -->
+
+</div> <!-- CERRAR AQUÍ -->
+
+<!-- PANEL MI CUENTA -->
+<div id="panelCuenta" class="panel-cuenta">
+
+<h1 class="titulo-principal">Mi Cuenta</h1>
+
+<div class="contenedor-cuenta">
+
+        <!-- INICIAR SESIÓN -->
+        <div class="columna">
+            <h2>Iniciar Sesión:</h2>
+            <p>Si ya eres nuestro cliente, por favor inicia tu sesión aquí.</p>
+
+            <label>Correo Electrónico:</label>
+            <input type="email">
+
+            <label>Contraseña:</label>
+            <input type="password">
+
+            <p class="link">¿Olvidaste tu contraseña?</p>
+
+            <button>INICIAR SESIÓN</button>
+        </div>
+
+        <!-- CREAR CUENTA -->
+        <div class="columna">
+            <h2>Crear Cuenta:</h2>
+            <p>Para crear una cuenta, por favor llena tu información aquí.</p>
+
+            <label>Correo Electrónico:</label>
+            <input type="email">
+
+            <label>Nombre:</label>
+            <input type="text">
+
+            <label>Apellido:</label>
+            <input type="text">
+
+            <label>Compañía:</label>
+            <input type="text">
+
+            <label>Nueva Contraseña:</label>
+            <input type="password">
+
+            <label>Confirmar Contraseña:</label>
+            <input type="password">
+
+            <div class="checkbox">
+                <input type="checkbox">
+                <span>
+                    He leído y acepto Términos y Condiciones y Autorizo el tratamiento de mis datos personales
+                </span>
+            </div>
+
+            <label>Captcha Código:</label>
+
+            <div class="captcha-box">
+                <span id="codigoCaptcha"></span>
+                <button type="button" onclick="generarCaptcha()">↻</button>
+            </div>
+
+            <input type="text" id="inputCaptcha" placeholder="Escribe el código aquí">
+
+            <button>ENVIAR</button>
+        </div>
+
+    </div> <!-- cierre contenedor-cuenta -->
+
+</div> <!-- cierre panelCuenta -->
+
+<section class="banner-slider">
+
+    <div class="slides">
+        <img src="img/24f3a321500247.563024e5e67a8.jpg" class="slide active">
+        <img src="img/recetas_conosavena_Granvita-1536x804-1.jpeg" class="slide">
+        <img src="img/hq720.jpg" class="slide">
+        <img src="img/050405_765820.avif" class="slide">
+    </div>
+
+     <div class="dots">
+        <span onclick="cambiarSlide(0)" class="dot active"></span>
+        <span onclick="cambiarSlide(1)" class="dot"></span>
+        <span onclick="cambiarSlide(2)" class="dot"></span>
+        <span onclick="cambiarSlide(3)" class="dot"></span>
+    </div>
+
+</section>
+
+<!-- ================= BANNER ================= -->
+
+<section class="banner">
+
+    <div class="card-producto">
+        <img src="img/helado-casero-yogurt-melocoton-2.webp">
+        <h2>HELADO CASERO</h2>
+        <h3>YOGURT MELOCOTÓN</h3>
+        <p>Helado cremoso con preparado de melocotón.</p>
+        <button class="btn-ver">VER PRODUCTO</button>
+    </div>
+
+    <div class="card-producto">
+        <img src="img/helado-casero-yogurt-fresa-3.webp">
+        <h2>HELADO CASERO</h2>
+        <h3>YOGURT FRESA</h3>
+        <p>Helado cremoso con preparado de fresa.</p>
+        <button class="btn-ver">VER PRODUCTO</button>
+    </div>
+
+    <div class="card-producto">
+        <img src="img/galleta-con-helado-jumbo-1.webp">
+        <h2>GALLETA CON</h2>
+        <h3>HELADO JUMBO</h3>
+        <p>Helado con cobertura sabor chocolate y maní.</p>
+        <button class="btn-ver">VER PRODUCTO</button>
+    </div>
+
+</section>
+
+<!-- ================= RECOMENDADOS ================= -->
+
+<section class="recomendados">
+
+<h2 class="titulo-seccion">Productos <span>recomendados</span></h2>
+<div class="linea-roja"></div>
+
+<div class="slider">
+
+    <button class="flecha izquierda" onclick="moverIzquierda()">❮</button>
+
+    <div class="contenedor-recomendados" id="sliderProductos">
+
+        <div class="card-rec">
+            <img src="img/cono-chococono-bakano-1.webp">
+            <h4>Cono Chococono Bakano</h4>
+            <p class="precio">$4.000</p>
+              <p class="gramo">$42.11 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/paleta-aloha-limon-3.webp">
+            <h4>Paleta Aloha Limón</h4>
+            <p class="precio">$2.000</p>
+            <p class="gramo">$30.77 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/helado-artesanal-postre-limon-1.webp">
+            <h4>Helado Artesanal Postre Limón</h4>
+            <p class="precio">$3.500</p>
+            <p class="gramo">$50.00 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/cono-chococono-2.webp">
+            <h4>Cono Chococono</h4>
+            <p class="precio">$3.500</p>
+            <p class="gramo">$38.89 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/paleta-jet-vainilla_-chocolate-1 (1).webp">
+            <h4>Paleta JET Vainilla Chocolate</h4>
+            <p class="precio">$5.000</p>
+            <p class="gramo">$80.65 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/torta-crem-helado-gold-frutos-rojos-3.webp">
+            <h4>Torta Crem Helado Gold Frutos Rojos</h4>
+            <p class="precio">$52.900</p>
+            <p class="gramo">$58.78 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-rec">
+            <img src="img/tarro-10l-yogurt-frutos-rojos-3.webp">
+            <h4>Tarro 10L Yogurt Frutos Rojos</h4>
+            <p class="precio">$84.900</p>
+            <p class="gramo">$16,980 / g</p>
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+    </div>
+
+    <button class="flecha derecha" onclick="moverDerecha()">❯</button>
+
+</div>
+<section class="acompanantes">
+
+    <h2 class="titulo-acompanantes">
+        Queremos recordarte <br>
+        <span>estos deliciosos acompañantes</span>
+    </h2>
+
+    <div class="linea-roja"></div>
+
+    <div class="contenedor-acompanantes">
+
+        <div class="card-acomp">
+            <img src="img/cono-chococono.webp" alt="Chococono">
+            <h4>Cono Chococono</h4>
+            <p class="precio">$3.500</p>
+            <p class="gramo">$38.89 / g</p>
+
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-acomp">
+            <img src="img/helado-artesanal-dulce-de-moras-leche-condensada-1.webp">
+            <h4>Helado Artesanal Dulce de Moras</h4>
+            <p class="precio">$3.500</p>
+            <p class="gramo">$50.00 / g</p>
+
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-acomp">
+            <img src="img/helado-artesanal-tres-leches-2.webp">
+            <h4>Helado Artesanal Tres Leches</h4>
+            <p class="precio">$3.500</p>
+            <p class="gramo">$50.00 / g</p>
+
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+        <div class="card-acomp">
+            <img src="img/paleta-jet-vainilla_-chocolate-1.webp">
+            <h4>Paleta Jet Vainilla Chocolate</h4>
+            <p class="precio">$5.000</p>
+            <p class="gramo">$80.65 / g</p>
+
+            <div class="control-cantidad">
+                <button onclick="restar(this)">-</button>
+                <input type="text" value="1" readonly>
+                <button onclick="sumar(this)">+</button>
+            </div>
+
+            <button class="btn-agregar">AGREGAR</button>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer-rojo">
+
+    <div class="footer-contenedor">
+
+        <div class="footer-col">
+            <h3>Línea de atención al cliente</h3>
+            <p>01 8000 511 834</p>
+            <p>servicioalcliente@mealscomercializadora.com.co</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Información Legal</h3>
+            <p>Política de tratamiento de datos</p>
+            <p>Términos y condiciones</p>
+            <p>Superintendencia de industria y comercio</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Línea Ética</h3>
+            <p>Número gratuito en Colombia 018000111671</p>
+            <p>Desde WhatsApp (+57) 3215933549</p>
+            <p>Portal: reporte.lineatransparencia.co/gruponutresa</p>
+            <p>Correo: puntogloton@gmail.com</p>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contáctanos</h3>
+            <p>Peticiones, quejas y reclamos</p>
+        </div>
+
+    </div>
+
+    <div class="footer-copy">
+        <p>Este sitio utiliza cookies para asegurar una excelente experiencia para usted.</p>
+    </div>
+
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+
+<script>
+
+function sumar(boton) {
+    let input = boton.parentElement.querySelector("input");
+    let valor = parseInt(input.value);
+    input.value = valor + 1;
+}
+
+function restar(boton) {
+    let input = boton.parentElement.querySelector("input");
+    let valor = parseInt(input.value);
+    if (valor > 1) {
+        input.value = valor - 1;
+    }
+}
+
+let slideActual = 0;
+const slides = document.querySelectorAll(".slide");
+const dots = document.querySelectorAll(".dot");
+
+function mostrarSlide(index) {
+    slides.forEach(slide => slide.classList.remove("active"));
+    dots.forEach(dot => dot.classList.remove("active"));
+
+    slides[index].classList.add("active");
+    dots[index].classList.add("active");
+}
+
+function cambiarSlide(index) {
+    slideActual = index;
+    mostrarSlide(slideActual);
+}
+
+</script>
+
+</body>
+</html>
+
+<script>
+    
+
+function mostrarCuenta(){
+
+document.getElementById("contenidoPrincipal").style.display="none";
+document.getElementById("panelCuenta").style.display="block";
+
+}
+</script>
+
+<script>
+let captchaActual = "";
+
+function generarCaptcha() {
+    const caracteres = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+    captchaActual = "";
+    
+    for (let i = 0; i < 5; i++) {
+        captchaActual += caracteres.charAt(Math.floor(Math.random() * caracteres.length));
+    }
+
+    document.getElementById("codigoCaptcha").textContent = captchaActual;
+}
+
+function validarCaptcha() {
+    const usuario = document.getElementById("inputCaptcha").value;
+
+    if (usuario === captchaActual) {
+        alert("Captcha correcto ✅");
+    } else {
+        alert("Captcha incorrecto ❌");
+        generarCaptcha();
+    }
+}
+
+window.onload = generarCaptcha;
+</script>
+
+<script>
+let slider = document.getElementById("sliderProductos");
+
+function moverDerecha() {
+    slider.scrollLeft += 250;
+}
+
+function moverIzquierda() {
+    slider.scrollLeft -= 250;
+}
+</script>
+
+<!-- POPUP ENTREGA -->
+<div id="popupEntrega" class="popup">
+<div class="popup-content">
+
+<span class="cerrar" onclick="cerrarPopup()">✖</span>
+
+<h3>Selecciona si quieres recibir tu pedido a domicilio o recogerlo en tienda</h3>
+
+<div class="botones-entrega">
+
+<button onclick="mostrarDomicilio()" class="btn-domicilio">
+ENTREGA A DOMICILIO
+</button>
+
+<button onclick="mostrarTienda()" class="btn-tienda">
+RECOGER EN TIENDA
+</button>
+
+</div>
+
+<div id="formDomicilio" class="form-opcion">
+
+<select>
+<option>Departamento</option>
+<option>Antioquia</option>
+<option>Cundinamarca</option>
+</select>
+
+<select>
+<option>Ciudad</option>
+<option>Medellín</option>
+<option>Bogotá</option>
+</select>
+
+<input type="text" placeholder="Dirección">
+
+<button onclick="confirmar()">CONFIRMAR</button>
+
+</div>
+
+<div id="formTienda" class="form-opcion">
+
+<select>
+<option>Seleccione una tienda</option>
+<option>MEDELLIN - Itagüí</option>
+<option>BOGOTÁ - Américas</option>
+</select>
+
+<button onclick="confirmar()">CONFIRMAR</button>
+
+</div>
+
+</div>
+</div>

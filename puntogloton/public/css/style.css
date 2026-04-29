@@ -1,0 +1,17 @@
+body{font-family:Arial, sans-serif;margin:0;background:#fdeac7;}
+.navbar{width:100%;background:linear-gradient(90deg,#ff007f,#ff66b2);padding:15px 30px;display:flex;justify-content:space-between;align-items:center;color:#fff}
+.logo{font-weight:bold;font-size:22px}
+.menu a{color:#fff;text-decoration:none;margin-left:16px}
+.contenedor{width:90%;margin:20px auto}
+.footer{background:#000;color:#fff;text-align:center;padding:14px;margin-top:40px}
+.form-registro{max-width:420px;margin:20px auto;display:flex;flex-direction:column;gap:10px}
+.form-registro input,.form-registro select,.form-registro button{padding:10px;border:1px solid #ccc;border-radius:6px}
+.form-registro button,.btn{background:#ff007f;color:#fff;border:none;border-radius:8px;padding:10px 14px;cursor:pointer}
+.btn-danger{background:#b3003b}
+.alert{background:#ffe3ec;border:1px solid #ff5c8a;padding:10px;border-radius:6px;margin:10px 0}
+.tabla{width:100%;border-collapse:collapse;margin-top:15px}
+.tabla th,.tabla td{border:1px solid #ddd;padding:8px;background:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.card{background:#fff3d4;border-radius:10px;padding:18px;text-align:center}
+.venta-row{display:flex;gap:10px;margin:10px 0}
+.venta-row select,.venta-row input{flex:1}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confirmación</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>Pedido Confirmado</h2>
+
+<div class="resumen">
+    <p><strong>Producto:</strong> <span id="p"></span></p>
+    <p><strong>Precio:</strong> $<span id="pr"></span></p>
+    <p><strong>Cliente:</strong> <span id="u"></span></p>
+    <p><strong>Correo:</strong> <span id="c"></span></p>
+</div>
+
+<script>
+    document.getElementById("p").textContent = localStorage.getItem("producto");
+    document.getElementById("pr").textContent = localStorage.getItem("precio");
+    document.getElementById("u").textContent = localStorage.getItem("usuario");
+    document.getElementById("c").textContent = localStorage.getItem("correo");
+</script>
+
+</body>
+</html>

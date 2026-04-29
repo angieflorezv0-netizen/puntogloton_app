@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trabaja con Nosotros — Punto Glotón</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<div class="navbar">
+    <div class="logo">Punto Glotón</div>
+
+    <div class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a href="contacto.html">Contacto</a>
+        <a class="active" href="trabaja.html">Únete</a>
+    </div>
+</div>
+
+<section class="hero-trabaja">
+    <div class="hero-text">
+        <h2>Trabaja con Nosotros</h2>
+        <p>Haz parte de la familia Punto Glotón</p>
+    </div>
+</section>
+
+<section class="intro-text">
+    <h2>Sé parte de una gran familia que llena de sabor y felicidad</h2>
+    <p>
+        En Punto Glotón queremos personas apasionadas, responsables, con actitud 
+        y ganas de crecer. Comprometidas con dar la mejor experiencia a nuestros clientes.
+    </p>
+    <p>
+        Si deseas ser parte del equipo, completa el formulario y pronto nos 
+        pondremos en contacto contigo.
+    </p>
+</section>
+
+<section class="vacantes-list">
+    <h3>Vacantes Disponibles</h3>
+    <ul>
+        <li>Cajero/a — Tiempo completo</li>
+        <li>Preparador/a de Helados — Medio tiempo</li>
+        <li>Atención al Cliente / Servicio — Fines de semana</li>
+    </ul>
+</section>
+
+<section class="form-postulate">
+    <h3>Postúlate Aquí</h3>
+
+    <form id="postulaForm">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="text" id="cedula" placeholder="Cédula" required>
+        <input type="text" id="telefono" placeholder="Teléfono" required>
+        <input type="email" id="email" placeholder="Correo electrónico" required>
+        <input type="text" id="puesto" placeholder="Puesto al que aspiras" required>
+
+        <button type="submit">Enviar solicitud</button>
+    </form>
+
+    <p id="mensajePostula"></p>
+</section>
+
+<footer class="footer">
+    © 2025 Punto Glotón — Sé parte de nuestro equipo
+</footer>
+
+
+<script>
+document.getElementById("postulaForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const msg = document.getElementById("mensajePostula");
+    msg.style.color = "green";
+    msg.textContent = "¡Gracias! Tu información ha sido enviada.";
+    e.target.reset();
+});
+</script>
+
+</body>
+</html>

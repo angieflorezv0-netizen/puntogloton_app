@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Compra tu Helado Favorito - Inicio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header-mimos">
+
+    <div class="header-top">
+
+        <div class="logo-container">
+            <img src="img/punto-gloton-high-resolution-logo.png" class="logo">
+        </div>
+
+        <div class="header-right">
+
+            <div class="info-superior">
+                <span>📍 Área De Cobertura</span>
+                <span>Configura Tu Método De Entrega</span>
+            </div>
+
+            <div class="buscador-acciones">
+
+                <div class="buscador">
+                    <input type="text" placeholder="Buscar por productos...">
+                    <button>🔍</button>
+                </div>
+
+    <a href="login.html" class="btn-sesion">INICIAR SESIÓN</a>
+    <a href="carrito.html" class="btn-carrito">🛒 MI CARRITO</a>
+
+            </div>
+
+        </div>
+    </div>
+
+    <div class="barra-roja">
+        <a href="#">COMPRA TU CREM HELADO ▼</a>
+        <a href="#">PACKS</a>
+        <a href="#">JUMBO</a>
+    </div>
+
+    <a href="principal.html" class="btn-volver">⬅ Volver al inicio</a>
+
+</header>
+
+
+<h1>Compra tu Helado Favorito</h1>
+<div class="filtros">
+   <div>
+    <label>Organizar por:</label>
+    <select class="selector-orden">
+        <option>Relevancia</option>
+        <option selected>Precio (menor a mayor)</option>
+        <option>Precio (mayor a menor)</option>
+        <option>Nombre (alfabético)</option>
+        <option>Mejores Descuentos</option>
+        <option>Más Vendidos</option>
+        <option>Destacados</option>
+    </select>
+  </div>
+</div>
+
+<div class="contenido-tienda">
+
+<!-- CATEGORÍAS -->
+  <div class="categorias">
+
+    <h3>Categoría</h3>
+
+    <ul>
+        <li>CONOS DE HELADO Y PALETAS</li>
+        <li>PACKS DE HELADO</li>
+        <li>LITROS DE HELADO</li>
+        <li>POSTRES</li>
+        <li>GOLD</li>
+    </ul>
+
+</div>
+
+<div class="grid-productos">
+    <div class="producto-box">
+         <img src="img/paleta-aloha-limon-3.webp">
+         <h3>paleta Aloha Limon</h3>
+         <p class="precio">$2,000</p>
+         <p class="gramo">$30.77 / g</p>
+         <div class="cantidad">
+             <button onclick="restar(this)">-</button>
+             <input type="text" value="1" readonly>
+             <button onclick="sumar(this)">+</button>
+         </div>
+         <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/paleta-aloha-naranja-3.webp">
+     <h3>Paleta Aloha Naranja</h3>
+     <p class="precio">$2,000</p>
+     <p class="gramo">$30.77 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/helado-artesanal-dulce-de-moras-leche-condensada-1.webp">
+     <h3>Helado Artesanal Dulce de Moras Leche Condensada</h3>
+     <p class="precio">$3,500</p>
+     <p class="gramo">$50.00 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/helado-artesanal-tres-leches-2.webp">
+     <h3>Helado Artesanal tresleches </h3>
+     <p class="precio">$3,500</p>
+     <p class="gramo">$50.00 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/paleta-jet-vainilla_-chocolate-1.webp">
+     <h3>paleta JET Vainilla Chocolate-1 </h3>
+     <p class="precio">$5,000</p>
+     <p class="gramo">$80.65 / g</p>
+    <div class="cantidad">
+        <button onclick="restar(this)">-</button>
+        <input type="text" value="1" readonly>
+        <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div> 
+
+<div class="producto-box">
+     <img src="img/vaso-1-litro-crem-helado-gold-vainilla-selecta-3.webp">
+     <h3>Vaso 1 litro Crem Helado GOLD Vainilla Selecta </h3>
+     <p class="precio">38,900</p>
+     <p class="gramo">$64.83 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/vaso-1-litro-crem-helado-gold-fondue-de-chocolate-2.webp">
+     <h3>Vaso 1 litro Crem Helado Gold Fondue de Chocolate </h3>
+     <p class="precio">$41,900</p>
+     <p class="gramo">$64.83 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/vaso-1-litro-crem-helado-gold-placer-macadamia-4.webp">
+     <h3>Vaso 1 litro Crem Helado Gold Placer Macadamia </h3>
+     <p class="precio">$43,900</p>
+     <p class="gramo">$73.17 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/torta-crem-helado-gold-frutos-rojos-3.webp">
+     <h3>Torta Crem Helado GOLD Frutos Rojos </h3>
+     <p class="precio">$52,900</p>
+     <p class="gramo">$58.78 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/torta-crem-helado-gold-tres-leches-2.webp">
+     <h3>Torta Crem Helado GOLD Tres Leches</h3>
+     <p class="precio">$52,900</p>
+     <p class="gramo">$58.78 / g</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/tarro-10-litros-brownie-&-cookies-2.webp">
+     <h3>Tarro 10 litros Brownie & Cookies </h3>
+     <p class="precio">$84,900</p>
+     <p class="gramo">$16,980 / Kg</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/tarro-10-litros-capuccino-colcafe-2.webp">
+     <h3>Tarro 10 Litros Capuccino Colcafe </h3>
+     <p class="precio">$84,900</p>
+     <p class="gramo">$16,980 / Kg</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+    <img src="img/tarro-10-litros-ron-pasas-2.webp">
+    <h3>Tarro 10 Litros Ron Pasas </h3>
+    <p class="precio">$84,900</p>
+    <p class="gramo">$16,980 / Kg</p>
+    <div class="cantidad">
+        <button onclick="restar(this)">-</button>
+        <input type="text" value="1" readonly>
+        <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/tarro-10-litros-vainilla-2.webp">
+     <h3>Tarro 10 Litros Vainilla</h3>
+     <p class="precio">$84,900</p>
+     <p class="gramo">$16,980 / Kg </p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>
+
+<div class="producto-box">
+     <img src="img/tarro-10-litros-vainilla-chips-de-colores-2.webp">
+     <h3>Tarro 10 Litros Vainilla Chips de Colores </h3>
+     <p class="precio">$84,900</p>
+     <p class="gramo">$16,980 / kg</p>
+     <div class="cantidad">
+         <button onclick="restar(this)">-</button>
+         <input type="text" value="1" readonly>
+         <button onclick="sumar(this)">+</button>
+     </div>
+     <button class="btn-agregar">AGREGAR</button>
+</div>  
+
+<script>
+
+function sumar(boton){
+
+let input = boton.parentElement.querySelector("input")
+
+input.value = parseInt(input.value) + 1
+
+}
+
+function restar(boton){
+
+let input = boton.parentElement.querySelector("input")
+
+if(input.value > 1){
+
+input.value = parseInt(input.value) - 1
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

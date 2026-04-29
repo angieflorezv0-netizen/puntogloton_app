@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacto — Punto Glotón</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">Punto Glotón</div>
+
+    <div class="menu">
+        <a href="index.html">Inicio</a>
+        <a href="menu.html">Menú</a>
+        <a class="active" href="contacto.html">Contacto</a>
+        <a href="trabaja.html">Únete</a>
+    </div>
+</div>
+
+<section class="hero-contacto">
+    <div class="hero-text">
+        <h2>Contáctanos</h2>
+        <p>Estamos aquí para ayudarte </p>
+    </div>
+</section>
+
+<main class="contact-main">
+
+    <section class="contact-info">
+        <h3>¿Preguntas? ¿Inquietudes? Déjanos un mensaje</h3>
+        <p>En Punto Glotón nos encanta escucharte. Escríbenos o visítanos en nuestras redes o tienda física.</p>
+
+        <div class="info-cards">
+            <div class="info-card">
+                <h4> Dirección</h4>
+                <p>Calle Sabor #123, dorada</p>
+            </div>
+
+            <div class="info-card">
+                <h4> Teléfono</h4>
+                <p>(+57) 3215933549</p>
+            </div>
+
+            <div class="info-card">
+                <h4> Correo</h4>
+                <p>heladería@puntogloton.com</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-form">
+        <h3>Envíanos un mensaje</h3>
+
+        <form id="formContacto">
+            <input type="text" id="nombre" placeholder="Tu nombre" required>
+            <input type="email" id="correo" placeholder="Tu correo electrónico" required>
+            <input type="text" id="asunto" placeholder="Asunto" required>
+            <textarea id="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <p id="mensajeExito"></p>
+    </section>
+
+</main>
+
+<footer class="footer">
+     2025 Punto Glotón — Todos los derechos reservados
+</footer>
+
+<script>
+document.getElementById("formContacto").addEventListener("submit", function(e){
+    e.preventDefault();
+    document.getElementById("mensajeExito").style.color = "green";
+    document.getElementById("mensajeExito").textContent = "¡Gracias! Tu mensaje ha sido enviado.";
+    e.target.reset();
+});
+</script>
+
+</body>
+</html>
